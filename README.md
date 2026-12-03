@@ -1,6 +1,6 @@
 # Dinzx-bail
 
-Dinzx-bail is a lightweight package wrapper around [Itsukichann/Baileys](https://github.com/Itsukichann/Baileys). It exposes the upstream socket API and helpers under the `dinzx-bail` package name.
+Dinzx-bail is a lightweight package wrapper around [dinzxxbail](https://github.com/Rawrom/Dinzx-bail). It exposes the upstream socket API and helpers under the `dinzx-bail` package name.
 
 ## Requirements
 
