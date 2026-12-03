@@ -4,6 +4,10 @@
   "description": "Dinzx-bail: Baileys WhatsApp Web API wrapper",
   "main": "index.js",
   "type": "commonjs",
+  "exports": {
+    ".": "./index.js",
+    "./WAProto": "./WAProto/index.js"
+  },
   "engines": {
     "node": ">=20.0.0"
   },

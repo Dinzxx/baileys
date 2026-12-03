@@ -17,7 +17,7 @@ npm install github:Rawrom/Dinzx-bail
 
 ```js
 const makeWASocket = require('dinzx-bail')
-const { useMultiFileAuthState, DisconnectReason } = makeWASocket
+const { useMultiFileAuthState } = makeWASocket
 
 async function start() {
   const { state, saveCreds } = await useMultiFileAuthState('./auth_info')
@@ -44,6 +44,21 @@ start().catch(console.error)
 ```
 
 Scan the QR code shown in your terminal with WhatsApp. Keep `auth_info` private: it contains credentials that can access your account. Never commit it or share it.
+
+## Access WAProto
+
+Dinzx-bail exposes the generated protocol definitions bundled by its Baileys dependency. The socket package also exposes `proto` as a named helper:
+
+```js
+const makeWASocket = require('dinzx-bail')
+const proto = require('dinzx-bail/WAProto')
+
+// Example: inspect a generated message type
+console.log(typeof proto.WebMessageInfo)
+console.log(typeof makeWASocket.proto.WebMessageInfo)
+```
+
+This is the upstream WAProto schema/runtime, not a complete guarantee that every new WhatsApp message type is parsed, decoded, or sendable. Supporting a newly introduced message may also require updating the `.proto` schema and generated files, plus Baileys' message encode/decode and send/receive logic. Those changes should be made in a maintained Baileys source fork and then consumed here; changing only this re-export will not add message support.
 
 ## Upstream API and attribution
 
