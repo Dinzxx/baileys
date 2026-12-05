@@ -1,7 +1,7 @@
 {
   "name": "dinzx-bail",
-  "version": "1.0.0",
-  "description": "Dinzx-bail: Baileys WhatsApp Web API wrapper",
+  "version": "1.1.0",
+  "description": "Dinzx-bail: updated Baileys WhatsApp Web API wrapper",
   "main": "index.js",
   "type": "commonjs",
   "exports": {
@@ -17,6 +17,6 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Rawrom/Dinzx-bail.git"
+    "url": "https://github.com/Dinzxx/Dinzx-bail.git"
   }
 }
